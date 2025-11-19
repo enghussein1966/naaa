@@ -1,0 +1,35 @@
+.result-card {
+  background: white;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  margin: 16px 0;
+}
+
+.result-card.success {
+  border-left: 4px solid #28a745;
+}
+
+.result-card.warning {
+  border-left: 4px solid #ffc107;
+}
+
+.result-card.error {
+  border-left: 4px solid #dc3545;
+}
+
+.result-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.result-label {
+  font-weight: bold;
+  color: #495057;
+}
+
+.result-value {
+  color: #212529;
+}

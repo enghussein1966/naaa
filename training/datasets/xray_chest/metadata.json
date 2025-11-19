@@ -1,0 +1,15 @@
+{
+  "name": "xray_chest",
+  "type": "images",
+  "total_samples": 100,
+  "splits": {
+    "train": 70,
+    "val": 15,
+    "test": 15
+  },
+  "image_size": [
+    224,
+    224
+  ],
+  "format": "PNG"
+}

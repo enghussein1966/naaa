@@ -1,0 +1,24 @@
+.file-upload-container {
+  border: 2px dashed #4a90e2;
+  border-radius: 8px;
+  padding: 40px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: #f8f9fa;
+}
+
+.file-upload-container:hover {
+  border-color: #357abd;
+  background: #e9ecef;
+}
+
+.upload-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.upload-hint {
+  color: #6c757d;
+  font-size: 14px;
+}

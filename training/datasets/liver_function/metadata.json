@@ -1,0 +1,14 @@
+{
+  "name": "liver_function",
+  "type": "lab_data",
+  "total_samples": 300,
+  "columns": [
+    "ALT",
+    "AST",
+    "ALP",
+    "Bilirubin",
+    "Albumin",
+    "Label"
+  ],
+  "format": "CSV"
+}

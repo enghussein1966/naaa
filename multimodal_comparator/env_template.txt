@@ -1,0 +1,95 @@
+# Medical AI System Environment Configuration Template
+# قالب إعدادات بيئة نظام الذكاء الاصطناعي الطبي
+
+# Database Configuration
+# إعدادات قاعدة البيانات
+DATABASE_TYPE=sqlite
+DATABASE_URL=medical_ai.db
+# For PostgreSQL: DATABASE_URL=postgresql://username:password@localhost:5432/medical_ai
+
+# API Configuration
+# إعدادات API
+API_SECRET_KEY=your-secret-key-here
+API_HOST=0.0.0.0
+API_PORT=8080
+API_DEBUG=false
+API_CORS_ORIGINS=http://localhost:3000,http://localhost:8080
+
+# Security Configuration
+# إعدادات الأمان
+ENABLE_ENCRYPTION=true
+ENABLE_RATE_LIMITING=true
+MAX_REQUESTS_PER_MINUTE=100
+SESSION_TIMEOUT=3600
+PASSWORD_MIN_LENGTH=8
+ENABLE_TWO_FACTOR=false
+
+# Monitoring Configuration
+# إعدادات المراقبة
+ENABLE_MONITORING=true
+MONITORING_INTERVAL=60
+ENABLE_ALERTS=true
+ALERT_EMAIL=admin@medicalai.com
+ENABLE_METRICS=true
+METRICS_RETENTION_DAYS=30
+
+# Backup Configuration
+# إعدادات النسخ الاحتياطي
+ENABLE_BACKUP=true
+BACKUP_INTERVAL=24
+BACKUP_RETENTION_DAYS=30
+BACKUP_LOCATION=backups
+BACKUP_ENCRYPTION=true
+
+# Error Handling Configuration
+# إعدادات معالجة الأخطاء
+ENABLE_ERROR_HANDLING=true
+MAX_ERROR_HISTORY=10000
+ENABLE_RETRY=true
+MAX_RETRIES=3
+RETRY_DELAY=1.0
+ENABLE_CIRCUIT_BREAKER=true
+
+# Logging Configuration
+# إعدادات السجلات
+LOG_LEVEL=INFO
+LOG_FILE=logs/medical_ai_system.log
+LOG_MAX_SIZE=10485760
+LOG_BACKUP_COUNT=5
+
+# ML Models Configuration
+# إعدادات نماذج التعلم الآلي
+ML_MODELS_URL=http://localhost:5001
+ML_MODELS_TIMEOUT=30
+ML_MODELS_RETRY_COUNT=3
+
+# Frontend Configuration
+# إعدادات الواجهة الأمامية
+FRONTEND_URL=http://localhost:3000
+FRONTEND_BUILD_PATH=frontend/dist
+
+# External Services
+# الخدمات الخارجية
+OPENAI_API_KEY=your-openai-api-key
+ANTHROPIC_API_KEY=your-anthropic-api-key
+GOOGLE_AI_API_KEY=your-google-ai-api-key
+
+# Email Configuration
+# إعدادات البريد الإلكتروني
+SMTP_SERVER=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USERNAME=your-email@gmail.com
+SMTP_PASSWORD=your-app-password
+SMTP_USE_TLS=true
+
+# Redis Configuration (Optional)
+# إعدادات Redis (اختياري)
+REDIS_URL=redis://localhost:6379/0
+REDIS_PASSWORD=
+REDIS_DB=0
+
+# Production Settings
+# إعدادات الإنتاج
+PRODUCTION=false
+DEBUG=false
+TESTING=false

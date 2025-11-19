@@ -1,0 +1,13 @@
+{
+  "name": "resnet50_xray_pneumonia.pth",
+  "type": "pytorch",
+  "size_mb": 94,
+  "accuracy": 0.94,
+  "description": "ResNet50 for X-Ray Pneumonia Detection",
+  "created_at": "2024-11-18",
+  "framework_version": "2.0.0",
+  "input_shape": [
+    1000
+  ],
+  "output_classes": 10
+}

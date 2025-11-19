@@ -1,0 +1,1 @@
+fastapi\nuvicorn\npydantic\nsqlalchemy\npython-multipart\nopencv-python\npillow\nscikit-learn\npandas\nnumpy\nscipy

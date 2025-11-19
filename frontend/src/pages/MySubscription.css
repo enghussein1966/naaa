@@ -1,0 +1,84 @@
+.my-subscription-page {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.subscription-card {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+}
+
+.subscription-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #e9ecef;
+}
+
+.subscription-status {
+  display: inline-block;
+  padding: 4px 12px;
+  background: #28a745;
+  color: white;
+  border-radius: 16px;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.subscription-price .amount {
+  font-size: 36px;
+  font-weight: bold;
+  color: #4a90e2;
+}
+
+.subscription-dates {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.subscription-actions {
+  display: flex;
+  gap: 16px;
+}
+
+.subscription-actions button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.usage-card {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.usage-month {
+  color: #6c757d;
+  margin-bottom: 24px;
+}
+
+.usage-item {
+  margin-bottom: 24px;
+}
+
+.usage-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #495057;
+}

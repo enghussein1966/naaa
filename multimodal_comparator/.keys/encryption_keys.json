@@ -1,0 +1,12 @@
+{
+  "keys": {
+    "c96d9e847596e5f7ccda8a8c7bf37d8b": {
+      "key": "bAotHH1M3VG1oAFcHyyAF3g3sZYOo440iMaKoF870qI=",
+      "created_at": "2025-09-13T23:09:13.127704",
+      "algorithm": "AES-256-GCM",
+      "active": true
+    }
+  },
+  "current_key_id": "c96d9e847596e5f7ccda8a8c7bf37d8b",
+  "updated_at": "2025-09-13T23:09:13.128700"
+}

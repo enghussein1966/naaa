@@ -1,0 +1,162 @@
+.subscription-plans-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.plans-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.plans-header h1 {
+  font-size: 36px;
+  margin-bottom: 16px;
+  color: #2c3e50;
+}
+
+.billing-toggle {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+.billing-toggle button {
+  padding: 12px 24px;
+  border: 2px solid #4a90e2;
+  background: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.billing-toggle button.active {
+  background: #4a90e2;
+  color: white;
+}
+
+.discount-badge {
+  background: #28a745;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  margin-right: 8px;
+}
+
+.plans-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.plan-card {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.plan-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.plan-card.professional {
+  border: 3px solid #4a90e2;
+  position: relative;
+}
+
+.plan-card.professional::before {
+  content: 'الأكثر شعبية';
+  position: absolute;
+  top: -15px;
+  right: 20px;
+  background: #4a90e2;
+  color: white;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.plan-header h2 {
+  font-size: 28px;
+  margin-bottom: 16px;
+  color: #2c3e50;
+}
+
+.plan-price {
+  display: flex;
+  align-items: baseline;
+  margin-bottom: 24px;
+}
+
+.plan-price .currency {
+  font-size: 24px;
+  color: #6c757d;
+}
+
+.plan-price .amount {
+  font-size: 48px;
+  font-weight: bold;
+  color: #4a90e2;
+  margin: 0 8px;
+}
+
+.plan-price .period {
+  font-size: 16px;
+  color: #6c757d;
+}
+
+.plan-features ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.plan-features li {
+  padding: 10px 0;
+  border-bottom: 1px solid #e9ecef;
+  color: #495057;
+}
+
+.analysis-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.analysis-tags .tag {
+  background: #e9ecef;
+  padding: 4px 12px;
+  border-radius: 16px;
+  font-size: 14px;
+  color: #495057;
+}
+
+.select-plan-btn {
+  width: 100%;
+  padding: 14px;
+  background: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.select-plan-btn:hover {
+  background: #357abd;
+}
+
+.plans-footer {
+  text-align: center;
+  color: #6c757d;
+  font-size: 14px;
+}

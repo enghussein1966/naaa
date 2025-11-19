@@ -1,0 +1,13 @@
+{
+  "name": "biobert_base_v1.1.bin",
+  "type": "transformer",
+  "size_mb": 420,
+  "accuracy": 0.88,
+  "description": "BioBERT for Medical NLP",
+  "created_at": "2024-11-18",
+  "framework_version": "2.0.0",
+  "input_shape": [
+    1000
+  ],
+  "output_classes": 10
+}

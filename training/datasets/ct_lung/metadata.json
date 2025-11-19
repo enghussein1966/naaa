@@ -1,0 +1,15 @@
+{
+  "name": "ct_lung",
+  "type": "images",
+  "total_samples": 30,
+  "splits": {
+    "train": 21,
+    "val": 4,
+    "test": 4
+  },
+  "image_size": [
+    512,
+    512
+  ],
+  "format": "PNG"
+}

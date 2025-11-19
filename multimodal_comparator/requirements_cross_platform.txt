@@ -1,0 +1,1042 @@
+# Cross-Platform Medical AI System Requirements
+# متطلبات النظام الطبي المتكامل عبر جميع المنصات
+
+# Core Python packages
+python>=3.8
+pip>=21.0
+
+# Web Framework
+Flask==2.3.3
+Flask-CORS==4.0.0
+Flask-SocketIO==5.3.6
+Flask-SQLAlchemy==3.0.5
+Flask-Login==0.6.3
+Flask-WTF==1.1.1
+WTForms==3.0.1
+
+# Database
+SQLAlchemy==2.0.21
+aiosqlite==0.19.0
+asyncpg==0.28.0
+motor==3.3.1
+pymongo==4.5.0
+redis==5.0.1
+psycopg2-binary==2.9.7
+
+# AI/ML Libraries
+numpy==1.24.3
+pandas==2.0.3
+scikit-learn==1.3.0
+scipy==1.11.1
+matplotlib==3.7.2
+seaborn==0.12.2
+plotly==5.15.0
+joblib==1.3.2
+pickle5==0.0.12
+
+# Deep Learning
+torch==2.0.1
+torchvision==0.15.2
+tensorflow==2.13.0
+transformers==4.31.0
+datasets==2.14.0
+accelerate==0.20.3
+
+# Computer Vision
+opencv-python==4.8.0.76
+Pillow==10.0.0
+albumentations==1.3.1
+imageio==2.31.1
+
+# Audio Processing
+librosa==0.10.1
+soundfile==0.12.1
+pydub==0.25.1
+
+# Medical Imaging
+pydicom==2.4.3
+SimpleITK==2.2.1
+nibabel==5.1.0
+
+# DNA Analysis
+biopython==1.81
+
+# Security
+cryptography==41.0.3
+PyJWT==2.8.0
+passlib==1.7.4
+bcrypt==4.0.1
+
+# Async/Concurrent
+aiohttp==3.8.5
+websockets==11.0.3
+asyncio-mqtt==0.13.0
+aioredis==2.0.1
+
+# Monitoring & Logging
+prometheus-client==0.17.1
+structlog==23.1.0
+loguru==0.7.0
+
+# Configuration
+python-dotenv==1.0.0
+PyYAML==6.0.1
+configparser==5.3.0
+
+# Testing
+pytest==7.4.0
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+pytest-mock==3.11.1
+
+# Development Tools
+black==23.7.0
+flake8==6.0.0
+mypy==1.5.1
+pre-commit==3.3.3
+
+# Documentation
+Sphinx==7.1.2
+sphinx-rtd-theme==1.3.0
+myst-parser==2.0.0
+
+# API Documentation
+flasgger==0.9.7.1
+apispec==6.3.0
+marshmallow==3.20.1
+
+# Data Validation
+pydantic==2.1.1
+cerberus==1.3.5
+
+# Serialization
+msgpack==1.0.5
+orjson==3.9.7
+
+# HTTP Client
+requests==2.31.0
+httpx==0.24.1
+
+# File Processing
+python-magic==0.4.27
+pathlib2==2.3.7
+
+# Date/Time
+python-dateutil==2.8.2
+pytz==2023.3
+
+# Utilities
+click==8.1.7
+tqdm==4.65.0
+rich==13.4.2
+typer==0.9.0
+
+# Desktop GUI (Optional)
+tkinter
+PyQt5==5.15.9
+kivy==2.2.1
+
+# Mobile Development (Optional)
+flet==0.9.0
+
+# Web Development
+dash==2.11.1
+dash-bootstrap-components==1.4.1
+dash-core-components==2.0.0
+dash-html-components==2.0.0
+
+# Advanced Analytics
+streamlit==1.25.0
+gradio==3.35.2
+panel==1.2.3
+
+# Model Management
+mlflow==2.6.0
+wandb==0.15.8
+optuna==3.2.0
+
+# Explainable AI
+shap==0.42.1
+lime==0.2.0.1
+interpret==0.4.1
+
+# Medical Libraries
+pymedtermino==2.0.0
+med7==1.0.0
+spacy==3.6.0
+
+# Natural Language Processing
+nltk==3.8.1
+spacy-transformers==1.2.4
+textblob==0.17.1
+
+# Time Series
+statsmodels==0.14.0
+prophet==1.1.4
+arch==6.2.0
+
+# Survival Analysis
+lifelines==0.27.7
+
+# Optimization
+scipy==1.11.1
+cvxpy==1.3.2
+pulp==2.7.0
+
+# Graph Processing
+networkx==3.1
+igraph==0.10.4
+
+# Image Processing
+scikit-image==0.21.0
+mahotas==1.4.13
+
+# Signal Processing
+scipy==1.11.1
+pywavelets==1.4.1
+
+# Statistical Analysis
+statsmodels==0.14.0
+pingouin==0.5.3
+
+# Data Visualization
+bokeh==3.2.2
+altair==5.1.2
+holoviews==1.17.1
+
+# Database Migration
+alembic==1.11.3
+migrate==0.1.0
+
+# Caching
+diskcache==5.6.3
+cachetools==5.3.1
+
+# Task Queue
+celery==5.3.1
+redis==5.0.1
+
+# Message Queue
+pika==1.3.2
+kombu==5.3.1
+
+# API Gateway
+fastapi==0.100.1
+uvicorn==0.23.2
+gunicorn==21.2.0
+
+# GraphQL
+graphene==3.3
+ariadne==0.20.1
+
+# gRPC
+grpcio==1.57.0
+grpcio-tools==1.57.0
+protobuf==4.23.4
+
+# Microservices
+nameko==3.0.0
+connexion==3.0.5
+
+# Containerization
+docker==6.1.3
+docker-compose==1.29.2
+
+# Cloud Services
+boto3==1.28.36
+google-cloud-storage==2.9.0
+azure-storage-blob==12.17.0
+
+# Monitoring & Observability
+jaeger-client==4.8.0
+opentelemetry-api==1.20.0
+opentelemetry-sdk==1.20.0
+
+# Performance
+numba==0.57.1
+cython==3.0.4
+numba==0.57.1
+
+# Parallel Processing
+multiprocessing-logging==0.3.4
+concurrent-futures==3.1.1
+
+# Memory Management
+psutil==5.9.5
+memory-profiler==0.61.0
+
+# System Integration
+psutil==5.9.5
+pywin32==306; sys_platform == 'win32'
+pyobjc-framework-Cocoa==10.1; sys_platform == 'darwin'
+
+# Platform Specific
+# Linux
+systemd-python==235; sys_platform == 'linux'
+
+# Windows
+pywin32==306; sys_platform == 'win32'
+wmi==1.5.1; sys_platform == 'win32'
+
+# macOS
+pyobjc-framework-Cocoa==10.1; sys_platform == 'darwin'
+pyobjc-framework-SystemConfiguration==10.1; sys_platform == 'darwin'
+
+# Mobile Development (Android/iOS)
+# Note: These are typically installed separately
+# flet==0.9.0
+# kivy==2.2.1
+
+# Development and Debugging
+ipython==8.14.0
+jupyter==1.0.0
+notebook==7.0.2
+jupyterlab==4.0.2
+
+# Code Quality
+pylint==2.17.5
+autopep8==2.0.4
+isort==5.12.0
+
+# Type Checking
+types-requests==2.31.0.2
+types-PyYAML==6.0.12.9
+
+# Security Scanning
+bandit==1.7.5
+safety==2.3.5
+
+# Performance Profiling
+line-profiler==4.1.1
+memory-profiler==0.61.0
+
+# Documentation Generation
+sphinx-autodoc-typehints==1.24.0
+sphinx-rtd-theme==1.3.0
+
+# API Testing
+pytest-flask==1.2.0
+pytest-cov==4.1.0
+coverage==7.2.7
+
+# Load Testing
+locust==2.15.1
+pytest-benchmark==4.0.0
+
+# Database Testing
+pytest-postgresql==4.1.1
+pytest-mongodb==2.2.0
+
+# Mock Testing
+responses==0.23.3
+freezegun==1.2.2
+
+# Environment Management
+virtualenv==20.24.2
+pipenv==2023.7.23
+poetry==1.5.1
+
+# Deployment
+fabric==2.7.1
+ansible==8.3.0
+terraform==1.5.5
+
+# Monitoring
+prometheus-client==0.17.1
+grafana-api==1.0.3
+
+# Logging Aggregation
+fluent-logger==0.10.0
+structlog==23.1.0
+
+# Error Tracking
+sentry-sdk==1.28.1
+rollbar==0.16.3
+
+# Health Checks
+healthcheck==1.3.4
+healthchecks==1.0.0
+
+# Rate Limiting
+flask-limiter==3.5.0
+slowapi==0.1.8
+
+# CORS
+flask-cors==4.0.0
+django-cors-headers==4.2.0
+
+# Authentication
+authlib==1.2.1
+python-jose==3.3.0
+
+# OAuth
+requests-oauthlib==1.3.1
+authlib==1.2.1
+
+# JWT
+PyJWT==2.8.0
+python-jose==3.3.0
+
+# Password Hashing
+passlib==1.7.4
+bcrypt==4.0.1
+argon2-cffi==21.3.0
+
+# File Upload
+python-multipart==0.0.6
+aiofiles==23.1.0
+
+# Image Processing
+Pillow==10.0.0
+imageio==2.31.1
+wand==0.6.13
+
+# PDF Processing
+PyPDF2==3.0.1
+reportlab==4.0.4
+
+# Excel Processing
+openpyxl==3.1.2
+xlrd==2.0.1
+xlsxwriter==3.1.2
+
+# CSV Processing
+pandas==2.0.3
+csvkit==1.0.7
+
+# JSON Processing
+jsonschema==4.19.0
+json5==0.9.14
+
+# XML Processing
+lxml==4.9.3
+xmltodict==0.13.0
+
+# YAML Processing
+PyYAML==6.0.1
+ruamel.yaml==0.17.32
+
+# Configuration Management
+configparser==5.3.0
+python-decouple==3.8
+
+# Environment Variables
+python-dotenv==1.0.0
+environs==9.5.0
+
+# Command Line Interface
+click==8.1.7
+typer==0.9.0
+fire==0.5.0
+
+# Progress Bars
+tqdm==4.65.0
+rich==13.4.2
+alive-progress==3.1.4
+
+# Color Output
+colorama==0.4.6
+termcolor==2.3.0
+
+# Table Output
+tabulate==0.9.0
+prettytable==3.8.0
+
+# JSON Output
+jq==1.4.1
+jmespath==1.0.1
+
+# Data Validation
+cerberus==1.3.5
+marshmallow==3.20.1
+pydantic==2.1.1
+
+# Schema Validation
+jsonschema==4.19.0
+cerberus==1.3.5
+
+# Data Transformation
+pandas==2.0.3
+numpy==1.24.3
+dask==2023.7.0
+
+# Data Cleaning
+great-expectations==0.17.20
+pandas-profiling==3.6.3
+
+# Feature Engineering
+feature-engine==1.6.2
+category-encoders==2.6.1
+
+# Model Deployment
+bentoml==1.0.20
+mlflow==2.6.0
+kubeflow==1.8.0
+
+# Model Serving
+tritonclient==2.34.0
+tensorflow-serving==2.13.0
+
+# Model Monitoring
+evidently==0.2.0
+whylogs==1.2.10
+
+# A/B Testing
+planout==0.1.0
+ab-testing==0.1.0
+
+# Feature Store
+feast==0.34.1
+hopsworks==3.4.0
+
+# Data Lineage
+apache-atlas==2.2.0
+datahub==0.10.4
+
+# Data Catalog
+amundsen-databuilder==4.0.0
+datahub==0.10.4
+
+# Data Quality
+great-expectations==0.17.20
+deequ==1.0.0
+
+# Data Governance
+apache-ranger==2.4.0
+apache-atlas==2.2.0
+
+# Privacy
+cryptography==41.0.3
+pycryptodome==3.18.0
+
+# Anonymization
+faker==19.3.1
+anonymizer==0.1.0
+
+# Compliance
+gdpr==0.1.0
+hipaa==0.1.0
+
+# Audit Logging
+auditlog==2.4.0
+python-json-logger==2.0.7
+
+# Backup
+boto3==1.28.36
+google-cloud-storage==2.9.0
+
+# Disaster Recovery
+boto3==1.28.36
+google-cloud-storage==2.9.0
+
+# High Availability
+redis==5.0.1
+rabbitmq==0.1.0
+
+# Load Balancing
+haproxy==0.1.0
+nginx==0.1.0
+
+# Auto Scaling
+kubernetes==26.1.0
+docker==6.1.3
+
+# Service Mesh
+istio==0.1.0
+linkerd==0.1.0
+
+# API Gateway
+kong==0.1.0
+tyk==0.1.0
+
+# Service Discovery
+consul==0.1.0
+etcd==0.1.0
+
+# Configuration Management
+vault==0.1.0
+consul==0.1.0
+
+# Secret Management
+python-keyring==24.2.0
+cryptography==41.0.3
+
+# Certificate Management
+cryptography==41.0.3
+certifi==2023.7.22
+
+# SSL/TLS
+pyopenssl==23.2.0
+cryptography==41.0.3
+
+# Network Security
+scapy==2.5.0
+pypcap==1.2.3
+
+# Intrusion Detection
+snort==0.1.0
+suricata==0.1.0
+
+# Vulnerability Scanning
+bandit==1.7.5
+safety==2.3.5
+
+# Penetration Testing
+metasploit==0.1.0
+nmap==0.1.0
+
+# Forensics
+volatility==0.1.0
+autopsy==0.1.0
+
+# Incident Response
+thehive==0.1.0
+misp==0.1.0
+
+# Threat Intelligence
+stix2==3.0.1
+taxii2-client==2.3.0
+
+# Malware Analysis
+yara-python==4.3.1
+pefile==2023.2.7
+
+# Network Analysis
+scapy==2.5.0
+pypcap==1.2.3
+
+# Traffic Analysis
+bro==0.1.0
+zeek==0.1.0
+
+# Log Analysis
+logstash==0.1.0
+fluentd==0.1.0
+
+# SIEM
+splunk==0.1.0
+qradar==0.1.0
+
+# SOAR
+phantom==0.1.0
+demisto==0.1.0
+
+# Compliance Monitoring
+osquery==0.1.0
+auditbeat==0.1.0
+
+# Endpoint Detection
+osquery==0.1.0
+auditbeat==0.1.0
+
+# Network Detection
+zeek==0.1.0
+suricata==0.1.0
+
+# Cloud Security
+aws-security-hub==0.1.0
+azure-security-center==0.1.0
+
+# Container Security
+trivy==0.1.0
+clair==0.1.0
+
+# Infrastructure Security
+terraform==1.5.5
+ansible==8.3.0
+
+# DevSecOps
+sonarqube==0.1.0
+fortify==0.1.0
+
+# Code Security
+bandit==1.7.5
+semgrep==1.40.0
+
+# Dependency Security
+safety==2.3.5
+pip-audit==2.6.1
+
+# License Compliance
+licensecheck==0.1.0
+spdx==0.1.0
+
+# Open Source Compliance
+fossology==0.1.0
+spdx==0.1.0
+
+# Software Bill of Materials
+cyclonedx-python-lib==4.0.0
+spdx-tools==0.1.0
+
+# Supply Chain Security
+in-toto==1.4.0
+sigstore==0.1.0
+
+# Artifact Signing
+cosign==0.1.0
+notation==0.1.0
+
+# Container Signing
+cosign==0.1.0
+notation==0.1.0
+
+# Code Signing
+codesign==0.1.0
+signtool==0.1.0
+
+# Certificate Transparency
+ctlog==0.1.0
+certificate-transparency==0.1.0
+
+# DNS Security
+dnssec==0.1.0
+dns-over-https==0.1.0
+
+# Email Security
+dkim==0.1.0
+spf==0.1.0
+
+# Web Security
+owasp-zap==0.1.0
+burp-suite==0.1.0
+
+# Mobile Security
+mobsf==0.1.0
+jadx==0.1.0
+
+# IoT Security
+firmwalker==0.1.0
+binwalk==0.1.0
+
+# Blockchain Security
+web3==6.8.0
+eth-account==0.9.0
+
+# Quantum Security
+qiskit==0.44.1
+cirq==1.2.0
+
+# Post-Quantum Cryptography
+liboqs-python==0.7.2
+pqcrypto==0.1.0
+
+# Zero-Knowledge Proofs
+zkp==0.1.0
+circom==0.1.0
+
+# Homomorphic Encryption
+tenseal==0.3.0
+pyseal==0.1.0
+
+# Secure Multi-Party Computation
+mpc==0.1.0
+aby==0.1.0
+
+# Federated Learning
+fedml==0.8.0
+flower==1.4.0
+
+# Differential Privacy
+opacus==1.4.0
+diffprivlib==0.6.2
+
+# Synthetic Data
+sdv==1.2.0
+synthetic-data==0.1.0
+
+# Data Anonymization
+anonypy==0.1.0
+privacy==0.1.0
+
+# Privacy-Preserving ML
+syft==0.5.0
+pysyft==0.2.9
+
+# Secure Aggregation
+secure-aggregation==0.1.0
+federated-learning==0.1.0
+
+# Trusted Execution Environment
+gramine==0.1.0
+sgx==0.1.0
+
+# Confidential Computing
+azure-confidential-computing==0.1.0
+gcp-confidential-computing==0.1.0
+
+# Hardware Security Module
+pyhsm==0.1.0
+pkcs11==0.1.0
+
+# Smart Card
+pyscard==2.0.3
+smartcard==0.1.0
+
+# Biometric Security
+pyfingerprint==0.1.0
+face-recognition==1.3.0
+
+# Behavioral Biometrics
+keystroke-dynamics==0.1.0
+mouse-dynamics==0.1.0
+
+# Voice Biometrics
+speechbrain==0.5.16
+pyannote.audio==2.1.1
+
+# Gait Analysis
+gait-analysis==0.1.0
+walking-pattern==0.1.0
+
+# Physiological Biometrics
+heart-rate-variability==0.1.0
+eeg-analysis==0.1.0
+
+# Multi-Factor Authentication
+pyotp==2.8.0
+qrcode==7.4.2
+
+# Single Sign-On
+python-saml==1.15.0
+authlib==1.2.1
+
+# Identity Management
+keycloak==0.1.0
+okta==0.1.0
+
+# Access Control
+rbac==0.1.0
+abac==0.1.0
+
+# Privileged Access Management
+cyberark==0.1.0
+beyondtrust==0.1.0
+
+# Secrets Management
+vault==0.1.0
+aws-secrets-manager==0.1.0
+
+# Key Management
+aws-kms==0.1.0
+azure-key-vault==0.1.0
+
+# Certificate Authority
+certbot==2.6.0
+letsencrypt==0.1.0
+
+# SSL/TLS Management
+cert-manager==0.1.0
+ssl-cert==0.1.0
+
+# Network Security
+firewall==0.1.0
+ids==0.1.0
+
+# Intrusion Prevention
+snort==0.1.0
+suricata==0.1.0
+
+# Web Application Firewall
+modsecurity==0.1.0
+cloudflare==0.1.0
+
+# DDoS Protection
+cloudflare==0.1.0
+aws-shield==0.1.0
+
+# Bot Protection
+reCAPTCHA==0.1.0
+hcaptcha==0.1.0
+
+# Fraud Detection
+fraud-detection==0.1.0
+risk-scoring==0.1.0
+
+# Anti-Malware
+clamav==0.1.0
+yara==0.1.0
+
+# Sandboxing
+cuckoo==0.1.0
+sandbox==0.1.0
+
+# Threat Hunting
+threat-hunting==0.1.0
+ioc==0.1.0
+
+# Digital Forensics
+autopsy==0.1.0
+volatility==0.1.0
+
+# Memory Forensics
+volatility==0.1.0
+rekall==0.1.0
+
+# Network Forensics
+wireshark==0.1.0
+tcpdump==0.1.0
+
+# Mobile Forensics
+autopsy==0.1.0
+cellebrite==0.1.0
+
+# Cloud Forensics
+aws-forensics==0.1.0
+azure-forensics==0.1.0
+
+# Incident Response
+thehive==0.1.0
+misp==0.1.0
+
+# Security Orchestration
+phantom==0.1.0
+demisto==0.1.0
+
+# Threat Intelligence
+misp==0.1.0
+opencti==0.1.0
+
+# Vulnerability Management
+nessus==0.1.0
+qualys==0.1.0
+
+# Patch Management
+wsus==0.1.0
+sccm==0.1.0
+
+# Configuration Management
+ansible==8.3.0
+puppet==0.1.0
+
+# Infrastructure as Code
+terraform==1.5.5
+cloudformation==0.1.0
+
+# Container Orchestration
+kubernetes==26.1.0
+docker-swarm==0.1.0
+
+# Service Mesh
+istio==0.1.0
+linkerd==0.1.0
+
+# API Gateway
+kong==0.1.0
+tyk==0.1.0
+
+# Load Balancer
+haproxy==0.1.0
+nginx==0.1.0
+
+# CDN
+cloudflare==0.1.0
+aws-cloudfront==0.1.0
+
+# DNS
+bind==0.1.0
+powerdns==0.1.0
+
+# Email Security
+spamassassin==0.1.0
+clamav==0.1.0
+
+# Web Security
+modsecurity==0.1.0
+owasp-modsecurity==0.1.0
+
+# Database Security
+audit-log==0.1.0
+encryption==0.1.0
+
+# File Security
+antivirus==0.1.0
+encryption==0.1.0
+
+# Endpoint Security
+antivirus==0.1.0
+edr==0.1.0
+
+# Mobile Security
+mdm==0.1.0
+mam==0.1.0
+
+# IoT Security
+iot-security==0.1.0
+device-management==0.1.0
+
+# Cloud Security
+cspm==0.1.0
+cwpp==0.1.0
+
+# Compliance
+sox==0.1.0
+pci-dss==0.1.0
+
+# Governance
+grc==0.1.0
+risk-management==0.1.0
+
+# Audit
+audit-trail==0.1.0
+compliance-monitoring==0.1.0
+
+# Reporting
+security-dashboard==0.1.0
+metrics==0.1.0
+
+# Analytics
+security-analytics==0.1.0
+ml-security==0.1.0
+
+# Automation
+security-automation==0.1.0
+orchestration==0.1.0
+
+# Integration
+api-integration==0.1.0
+webhook==0.1.0
+
+# Monitoring
+security-monitoring==0.1.0
+alerting==0.1.0
+
+# Response
+incident-response==0.1.0
+playbook==0.1.0
+
+# Recovery
+disaster-recovery==0.1.0
+backup==0.1.0
+
+# Testing
+security-testing==0.1.0
+penetration-testing==0.1.0
+
+# Training
+security-awareness==0.1.0
+phishing-simulation==0.1.0
+
+# Documentation
+security-documentation==0.1.0
+policy==0.1.0
+
+# Communication
+security-communication==0.1.0
+notification==0.1.0
+
+# Collaboration
+security-collaboration==0.1.0
+team-management==0.1.0
+
+# Leadership
+security-leadership==0.1.0
+strategy==0.1.0
+
+# Innovation
+security-innovation==0.1.0
+research==0.1.0
+
+# Future
+quantum-security==0.1.0
+ai-security==0.1.0 

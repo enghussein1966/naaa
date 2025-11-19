@@ -1,0 +1,145 @@
+# Training Configuration for Advanced Medical AI System
+# This file contains all training parameters for different models
+
+# General Settings
+general:
+  project_name: "Medical AI Ultimate"
+  version: "3.0.0"
+  random_seed: 42
+  device: "cuda"  # cuda, cpu, or mps
+  num_workers: 4
+  mixed_precision: true
+
+# Medical Image Segmentation (nnU-Net + MONAI)
+medical_imaging:
+  nnunet:
+    task_id: 100
+    task_name: "Medical_Segmentation"
+    input_channels: 1
+    num_classes: 3  # background, organ, tumor
+    batch_size: 2
+    num_epochs: 1000
+    learning_rate: 0.01
+    optimizer: "SGD"
+    momentum: 0.99
+    weight_decay: 0.00003
+    patch_size: [128, 128, 128]
+    
+  monai:
+    model_name: "UNet"
+    spatial_dims: 3
+    in_channels: 1
+    out_channels: 2
+    channels: [16, 32, 64, 128, 256]
+    strides: [2, 2, 2, 2]
+    batch_size: 4
+    num_epochs: 500
+    learning_rate: 0.0001
+    optimizer: "Adam"
+    loss_function: "DiceCELoss"
+    val_interval: 2
+    
+  data_augmentation:
+    random_flip: true
+    random_rotate: true
+    random_scale: true
+    random_intensity: true
+    elastic_deform: true
+
+# Genomic Variant Calling (DeepVariant)
+genomics:
+  deepvariant:
+    model_type: "WGS"  # WGS, WES, or PACBIO
+    num_shards: 64
+    make_examples_extra_args: ""
+    call_variants_extra_args: ""
+    postprocess_variants_extra_args: ""
+    min_mapping_quality: 20
+    min_base_quality: 10
+    
+  training:
+    batch_size: 512
+    num_epochs: 50
+    learning_rate: 0.001
+    checkpoint_frequency: 5000
+
+# Medical Text Processing (BioBERT)
+nlp:
+  biobert:
+    model_name: "dmis-lab/biobert-base-cased-v1.2"
+    max_seq_length: 512
+    batch_size: 16
+    num_epochs: 10
+    learning_rate: 0.00002
+    warmup_steps: 500
+    weight_decay: 0.01
+    
+  tasks:
+    ner:  # Named Entity Recognition
+      enabled: true
+      num_labels: 9  # O, B-DISEASE, I-DISEASE, B-DRUG, I-DRUG, etc.
+      
+    qa:  # Question Answering
+      enabled: true
+      max_answer_length: 30
+      
+    classification:  # Text Classification
+      enabled: true
+      num_labels: 10
+
+# ECG Analysis
+biosignals:
+  ecg:
+    model: "1D-CNN-LSTM"
+    input_length: 5000
+    num_leads: 12
+    batch_size: 64
+    num_epochs: 100
+    learning_rate: 0.001
+    num_classes: 10  # Normal + 9 arrhythmia types
+
+# Lab Analysis
+lab_analysis:
+  cbc:
+    model: "GradientBoosting"
+    n_estimators: 100
+    max_depth: 5
+    learning_rate: 0.1
+    
+  liver_kidney:
+    model: "RandomForest"
+    n_estimators: 200
+    max_depth: 10
+
+# Training Data Paths
+data_paths:
+  medical_images: "./training/datasets/medical_images"
+  genomic_data: "./training/datasets/genomic_data"
+  clinical_text: "./training/datasets/clinical_text"
+  biosignals: "./training/datasets/biosignals"
+  lab_data: "./training/datasets/lab_data"
+
+# Model Checkpoints
+checkpoints:
+  save_dir: "./training/checkpoints"
+  save_frequency: 10  # epochs
+  keep_last_n: 5
+
+# Logging
+logging:
+  log_dir: "./training/logs"
+  tensorboard: true
+  wandb: false
+  log_frequency: 100  # steps
+
+# Evaluation
+evaluation:
+  metrics:
+    - "accuracy"
+    - "precision"
+    - "recall"
+    - "f1_score"
+    - "dice_score"
+    - "iou"
+  validation_split: 0.2
+  test_split: 0.1

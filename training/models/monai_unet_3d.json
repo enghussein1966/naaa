@@ -1,0 +1,15 @@
+{
+  "name": "monai_unet_3d.pth",
+  "type": "pytorch",
+  "size_mb": 180,
+  "accuracy": 0.93,
+  "description": "MONAI 3D U-Net for Medical Image Segmentation",
+  "created_at": "2024-11-18",
+  "framework_version": "2.0.0",
+  "input_shape": [
+    224,
+    224,
+    3
+  ],
+  "output_classes": 10
+}

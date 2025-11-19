@@ -1,0 +1,13 @@
+{
+  "name": "kidney_function",
+  "type": "lab_data",
+  "total_samples": 300,
+  "columns": [
+    "Test1",
+    "Test2",
+    "Test3",
+    "Test4",
+    "Label"
+  ],
+  "format": "CSV"
+}

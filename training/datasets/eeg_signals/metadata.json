@@ -1,0 +1,7 @@
+{
+  "name": "eeg_signals",
+  "type": "signals",
+  "total_samples": 100,
+  "signal_length": 2000,
+  "num_classes": 5
+}

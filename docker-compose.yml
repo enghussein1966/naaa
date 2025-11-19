@@ -1,0 +1,155 @@
+version: '3.8'
+
+services:
+  # Medical AI Backend
+  medical-backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: medical-ai-backend
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=postgresql://medical_user:medical_pass@postgres:5432/medical_db
+      - REDIS_URL=redis://redis:6379/0
+      - SECRET_KEY=your-secret-key-change-in-production
+    volumes:
+      - ./backend:/app
+      - medical-uploads:/app/uploads
+    depends_on:
+      - postgres
+      - redis
+    networks:
+      - medical-network
+    restart: unless-stopped
+
+  # Multimodal Comparator Backend
+  comparator-backend:
+    build:
+      context: ./multimodal_comparator/backend
+      dockerfile: Dockerfile
+    container_name: comparator-backend
+    ports:
+      - "8001:8001"
+    environment:
+      - DATABASE_URL=postgresql://comparator_user:comparator_pass@postgres:5432/comparator_db
+      - REDIS_URL=redis://redis:6379/1
+    volumes:
+      - ./multimodal_comparator:/app
+      - comparator-uploads:/app/uploads
+    depends_on:
+      - postgres
+      - redis
+    networks:
+      - medical-network
+    restart: unless-stopped
+
+  # Medical Frontend
+  medical-frontend:
+    build:
+      context: ./src
+      dockerfile: Dockerfile
+    container_name: medical-frontend
+    ports:
+      - "3000:3000"
+    environment:
+      - VITE_API_URL=http://localhost:8000
+    volumes:
+      - ./src:/app
+      - /app/node_modules
+    depends_on:
+      - medical-backend
+    networks:
+      - medical-network
+    restart: unless-stopped
+
+  # Comparator Frontend
+  comparator-frontend:
+    build:
+      context: ./multimodal_comparator/frontend
+      dockerfile: Dockerfile
+    container_name: comparator-frontend
+    ports:
+      - "3001:3001"
+    environment:
+      - REACT_APP_API_URL=http://localhost:8001
+    volumes:
+      - ./multimodal_comparator/frontend:/app
+      - /app/node_modules
+    depends_on:
+      - comparator-backend
+    networks:
+      - medical-network
+    restart: unless-stopped
+
+  # PostgreSQL Database
+  postgres:
+    image: postgres:14-alpine
+    container_name: medical-postgres
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres
+      - POSTGRES_MULTIPLE_DATABASES=medical_db,comparator_db
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      - ./init-databases.sh:/docker-entrypoint-initdb.d/init-databases.sh
+    ports:
+      - "5432:5432"
+    networks:
+      - medical-network
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Redis Cache
+  redis:
+    image: redis:7-alpine
+    container_name: medical-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-data:/data
+    networks:
+      - medical-network
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # Nginx Reverse Proxy
+  nginx:
+    image: nginx:alpine
+    container_name: medical-nginx
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./nginx/ssl:/etc/nginx/ssl:ro
+    depends_on:
+      - medical-backend
+      - comparator-backend
+      - medical-frontend
+      - comparator-frontend
+    networks:
+      - medical-network
+    restart: unless-stopped
+
+volumes:
+  postgres-data:
+    driver: local
+  redis-data:
+    driver: local
+  medical-uploads:
+    driver: local
+  comparator-uploads:
+    driver: local
+
+networks:
+  medical-network:
+    driver: bridge

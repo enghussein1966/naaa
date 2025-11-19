@@ -1,0 +1,15 @@
+{
+  "name": "mri_brain",
+  "type": "images",
+  "total_samples": 50,
+  "splits": {
+    "train": 35,
+    "val": 7,
+    "test": 7
+  },
+  "image_size": [
+    256,
+    256
+  ],
+  "format": "PNG"
+}

@@ -1,0 +1,207 @@
+openapi: 3.0.3
+info:
+  title: Medical AI System API
+  description: API for medical data analysis and health tracking
+  version: 1.0.0
+
+servers:
+  - url: http://localhost:5000/api
+    description: Development server
+
+paths:
+  /health:
+    get:
+      summary: Health check endpoint
+      description: Check if the server is running
+      responses:
+        '200':
+          description: Server is healthy
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                    example: ok
+                  message:
+                    type: string
+                    example: 🚀 Server healthy
+
+  /api/models/info:
+    get:
+      summary: Get available AI models
+      description: Returns information about all available AI models
+      responses:
+        '200':
+          description: List of available models
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                  models:
+                    type: object
+                    additionalProperties:
+                      type: string
+                  total_models:
+                    type: integer
+
+  /api/analyze/basic:
+    post:
+      summary: Basic medical data analysis
+      description: Analyze basic medical data using AI models
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                lab_values:
+                  type: object
+                  additionalProperties:
+                    type: number
+                algorithm:
+                  type: string
+                  enum: [ensemble, logistic, random_forest, svm, knn, naive_bayes, decision_tree]
+                  default: ensemble
+      responses:
+        '200':
+          description: Analysis results
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                  analysis:
+                    type: object
+                  timestamp:
+                    type: string
+                    format: date-time
+        '500':
+          description: Server error
+
+  /api/analyze/image:
+    post:
+      summary: Medical image analysis
+      description: Analyze medical images using CNN
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                image:
+                  type: string
+                  description: Base64 encoded image data
+      responses:
+        '200':
+          description: Image analysis results
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                  analysis:
+                    type: object
+                  timestamp:
+                    type: string
+                    format: date-time
+        '500':
+          description: Server error
+
+  /api/analyze/timeseries:
+    post:
+      summary: Time series data analysis
+      description: Analyze time series medical data using LSTM
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                time_values:
+                  type: array
+                  items:
+                    type: number
+      responses:
+        '200':
+          description: Time series analysis results
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                  analysis:
+                    type: object
+                  timestamp:
+                    type: string
+                    format: date-time
+        '500':
+          description: Server error
+
+  /api/analyze/anomaly:
+    post:
+      summary: Anomaly detection
+      description: Detect anomalies in medical data
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                values:
+                  type: array
+                  items:
+                    type: number
+      responses:
+        '200':
+          description: Anomaly detection results
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                  analysis:
+                    type: object
+                  timestamp:
+                    type: string
+                    format: date-time
+        '500':
+          description: Server error
+
+components:
+  schemas:
+    AnalysisResult:
+      type: object
+      properties:
+        success:
+          type: boolean
+        analysis:
+          type: object
+        timestamp:
+          type: string
+          format: date-time
+
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+
+security:
+  - bearerAuth: []

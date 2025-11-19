@@ -1,0 +1,107 @@
+{
+  "total_datasets": 8,
+  "total_samples": 1880,
+  "datasets": [
+    {
+      "name": "xray_chest",
+      "type": "images",
+      "total_samples": 100,
+      "splits": {
+        "train": 70,
+        "val": 15,
+        "test": 15
+      },
+      "image_size": [
+        224,
+        224
+      ],
+      "format": "PNG"
+    },
+    {
+      "name": "mri_brain",
+      "type": "images",
+      "total_samples": 50,
+      "splits": {
+        "train": 35,
+        "val": 7,
+        "test": 7
+      },
+      "image_size": [
+        256,
+        256
+      ],
+      "format": "PNG"
+    },
+    {
+      "name": "ct_lung",
+      "type": "images",
+      "total_samples": 30,
+      "splits": {
+        "train": 21,
+        "val": 4,
+        "test": 4
+      },
+      "image_size": [
+        512,
+        512
+      ],
+      "format": "PNG"
+    },
+    {
+      "name": "ecg_signals",
+      "type": "signals",
+      "total_samples": 500,
+      "signal_length": 1000,
+      "num_classes": 5
+    },
+    {
+      "name": "eeg_signals",
+      "type": "signals",
+      "total_samples": 100,
+      "signal_length": 2000,
+      "num_classes": 5
+    },
+    {
+      "name": "cbc_tests",
+      "type": "lab_data",
+      "total_samples": 500,
+      "columns": [
+        "WBC",
+        "RBC",
+        "Hemoglobin",
+        "Hematocrit",
+        "Platelets",
+        "Label"
+      ],
+      "format": "CSV"
+    },
+    {
+      "name": "liver_function",
+      "type": "lab_data",
+      "total_samples": 300,
+      "columns": [
+        "ALT",
+        "AST",
+        "ALP",
+        "Bilirubin",
+        "Albumin",
+        "Label"
+      ],
+      "format": "CSV"
+    },
+    {
+      "name": "kidney_function",
+      "type": "lab_data",
+      "total_samples": 300,
+      "columns": [
+        "Test1",
+        "Test2",
+        "Test3",
+        "Test4",
+        "Label"
+      ],
+      "format": "CSV"
+    }
+  ],
+  "last_updated": "2024-11-18"
+}

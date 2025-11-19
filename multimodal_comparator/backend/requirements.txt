@@ -1,0 +1,45 @@
+# Core FastAPI dependencies
+fastapi>=0.104.0,<1.0.0
+uvicorn[standard]>=0.24.0,<1.0.0
+python-multipart>=0.0.6,<1.0.0
+
+# Database
+sqlalchemy>=2.0.0,<3.0.0
+alembic>=1.12.0,<2.0.0
+psycopg2-binary>=2.9.0,<3.0.0  # PostgreSQL support (optional)
+
+# Authentication & Security
+python-jose[cryptography]>=3.3.0,<4.0.0
+passlib[bcrypt]>=1.7.0,<2.0.0
+python-dotenv>=1.0.0,<2.0.0
+
+# Data validation
+pydantic[email]>=2.4.0,<3.0.0
+
+# System monitoring
+psutil>=5.9.0,<6.0.0
+
+# File processing
+Pillow>=10.0.0,<11.0.0
+python-magic>=0.4.0,<1.0.0  # File type detection
+
+# HTTP client for external APIs
+httpx>=0.25.0,<1.0.0
+
+# Async task queue (optional)
+celery[redis]>=5.3.0,<6.0.0
+redis>=5.0.0,<6.0.0
+
+# Development dependencies
+pytest>=7.4.0,<8.0.0
+pytest-asyncio>=0.21.0,<1.0.0
+black>=23.9.0,<24.0.0
+isort>=5.12.0,<6.0.0
+mypy>=1.6.0,<2.0.0
+
+# Production server (alternative to uvicorn)
+gunicorn>=21.2.0,<22.0.0
+
+# Additional dependencies from memory
+PyYAML>=6.0.1,<7.0.0
+cryptography>=41.0.8,<46.0.0

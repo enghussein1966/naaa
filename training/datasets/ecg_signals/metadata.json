@@ -1,0 +1,7 @@
+{
+  "name": "ecg_signals",
+  "type": "signals",
+  "total_samples": 500,
+  "signal_length": 1000,
+  "num_classes": 5
+}

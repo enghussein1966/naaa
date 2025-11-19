@@ -1,0 +1,14 @@
+{
+  "name": "cbc_tests",
+  "type": "lab_data",
+  "total_samples": 500,
+  "columns": [
+    "WBC",
+    "RBC",
+    "Hemoglobin",
+    "Hematocrit",
+    "Platelets",
+    "Label"
+  ],
+  "format": "CSV"
+}

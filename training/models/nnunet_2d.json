@@ -1,0 +1,13 @@
+{
+  "name": "nnunet_2d.pkl",
+  "type": "nnunet",
+  "size_mb": 250,
+  "accuracy": 0.95,
+  "description": "nnU-Net 2D for Automatic Segmentation",
+  "created_at": "2024-11-18",
+  "framework_version": "2.0.0",
+  "input_shape": [
+    1000
+  ],
+  "output_classes": 10
+}

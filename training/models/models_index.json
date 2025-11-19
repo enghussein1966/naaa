@@ -1,0 +1,84 @@
+{
+  "total_models": 11,
+  "total_size_mb": 1562,
+  "models": [
+    {
+      "name": "resnet50_xray_pneumonia.pth",
+      "type": "pytorch",
+      "size_mb": 94,
+      "accuracy": 0.94,
+      "description": "ResNet50 for X-Ray Pneumonia Detection"
+    },
+    {
+      "name": "unet_brain_tumor.h5",
+      "type": "tensorflow",
+      "size_mb": 120,
+      "accuracy": 0.92,
+      "description": "U-Net for Brain Tumor Segmentation"
+    },
+    {
+      "name": "resnet50_ct_lung.pth",
+      "type": "pytorch",
+      "size_mb": 94,
+      "accuracy": 0.91,
+      "description": "ResNet50 for CT Lung Nodule Detection"
+    },
+    {
+      "name": "lstm_ecg_arrhythmia.h5",
+      "type": "tensorflow",
+      "size_mb": 45,
+      "accuracy": 0.96,
+      "description": "LSTM for ECG Arrhythmia Classification"
+    },
+    {
+      "name": "cnn_eeg_seizure.h5",
+      "type": "tensorflow",
+      "size_mb": 52,
+      "accuracy": 0.89,
+      "description": "CNN for EEG Seizure Detection"
+    },
+    {
+      "name": "biobert_base_v1.1.bin",
+      "type": "transformer",
+      "size_mb": 420,
+      "accuracy": 0.88,
+      "description": "BioBERT for Medical NLP"
+    },
+    {
+      "name": "random_forest_cbc.pkl",
+      "type": "sklearn",
+      "size_mb": 15,
+      "accuracy": 0.85,
+      "description": "Random Forest for CBC Analysis"
+    },
+    {
+      "name": "xgboost_liver.pkl",
+      "type": "sklearn",
+      "size_mb": 12,
+      "accuracy": 0.87,
+      "description": "XGBoost for Liver Function Prediction"
+    },
+    {
+      "name": "monai_unet_3d.pth",
+      "type": "pytorch",
+      "size_mb": 180,
+      "accuracy": 0.93,
+      "description": "MONAI 3D U-Net for Medical Image Segmentation"
+    },
+    {
+      "name": "nnunet_2d.pkl",
+      "type": "nnunet",
+      "size_mb": 250,
+      "accuracy": 0.95,
+      "description": "nnU-Net 2D for Automatic Segmentation"
+    },
+    {
+      "name": "deepvariant_wgs.pb",
+      "type": "tensorflow",
+      "size_mb": 280,
+      "accuracy": 0.99,
+      "description": "DeepVariant for Genomic Variant Calling"
+    }
+  ],
+  "last_updated": "2024-11-18"
+}
